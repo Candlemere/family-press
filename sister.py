@@ -7,9 +7,7 @@ def outside(record):
     if set(record)!=keys or record['approved'] is not True or record['audience']!='outside':
         raise ValueError("Outside approval or exact fields missing")
     paras=''.join('<p>'+escape(s)+'</p>' for s in record['paragraphs'])
-    return sheet(1,"Sister Cities • Christmas letter","Winter 2027",f"""
-    <h1>{escape(record['title'])}</h1><small>✦ &nbsp; A dispatch from the Bennett family &nbsp; ✦</small>
+    return sheet(1,"The Bennett family Christmas letter","Winter 2027",f"""
+    <h1>{escape(record['title'])}</h1><small>✦ &nbsp; The Bennett Bulletin • Sister Cities edition &nbsp; ✦</small>
     <div class="letter"><i>{escape(record['greeting'])}</i><br><br>{paras}<br>
-    <h3>{escape(record['signature'])}</h3></div><aside>✦ &nbsp; Merry Christmas &nbsp; ✦</aside>""")
-
-
+    <h3>{escape(record['signature'])}</h3></div><aside>With love from the Bennetts and Biscuit, our dog</aside>""")

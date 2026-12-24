@@ -16,3 +16,7 @@ Arthur, 38, enjoys woodwork, grilling and astronomy. Margaret, 36, gardens, bake
 
 Check dates, turns, menu, weather timestamp, rain plan, school or library details, reading level, representation, quote permission, story continuity and votes. Solve puzzles and inspect every illustration. Compare the marked proof with final decisions. Confirm legibility, page count, mobile flow and the detached diary. Record the approving parent and revision in the private workflow. Review external letters separately and inspect the entire archive before handoff.
 
+
+## Letters beyond the household
+
+Write for a relative who has never read the paper. Identify the family and occasion first. Explain the town game and the reader’s place in it in a sentence or two. Share a few concrete highlights, name the people involved where approved, and give readers a question they can answer without knowing any family lore.
