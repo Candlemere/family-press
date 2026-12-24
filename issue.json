@@ -1,0 +1,121 @@
+﻿{
+  "title": "The Bennett Bulletin",
+  "town": "Maplewood",
+  "anchor": "2027-05-02", "start": "2027-05-02",
+  "volume": "Vol. I   •   No. 18",
+  "price": "Price one hug",
+  "readers": [
+    "▲ Theodore",
+    "● Lucy",
+    "■ Henry"
+  ],
+  "days": [
+    [
+      "Sun",
+      "Fair 68°",
+      "Council at 4",
+      "Roast chicken"
+    ],
+    [
+      "Mon",
+      "Rain 61°",
+      "Return library books",
+      "Tomato soup"
+    ],
+    [
+      "Tue",
+      "Clear 69°",
+      "Sketch birds at 5",
+      "Bean tacos"
+    ],
+    [
+      "Wed",
+      "Clouds 64°",
+      "Story hour at 3",
+      "Spaghetti"
+    ],
+    [
+      "Thu",
+      "Rain 62°",
+      "Make plant labels",
+      "Baked potatoes"
+    ],
+    [
+      "Fri",
+      "Fair 71°",
+      "Grandparents at 6",
+      "Pancakes"
+    ],
+    [
+      "Sat",
+      "Sun 73°",
+      "Garden crew at 10",
+      "Grilled corn & burgers"
+    ]
+  ],
+  "headline": "Town Council Approves Backyard Wildlife Sanctuary",
+  "deck": "Saturday work party to welcome birds, butterflies and other distinguished visitors",
+  "lead": [
+    "The first applicant arrived before the vote. A small bird landed on the model roof, inspected the premises and left without signing a lease.",
+    "By a show of hands, the Bennetts set aside the sunny strip along the fence for flowers and a nest box. Lucy marked the boundary in chalk. Henry sent a fleet of three dump trucks to deliver a tablespoon of dirt.",
+    "Arthur will build the box without the model’s little perch. Theodore spotted the reason in a field guide. Turn to page three for his report."
+  ],
+  "briefs": [
+    [
+      "Bulletin exclusive",
+      "Tooth goes missing",
+      "Lucy’s first loose tooth came out in a pear. She washed it, wrapped it in a napkin and labeled the parcel “VERY SMALL.” The pear was released without charge."
+    ],
+    [
+      "Foreign affairs",
+      "Two more for supper",
+      "Grandma and Grandpa arrive from Willow Bend on Friday. They have accepted the west bedroom and offered to pay in strawberry jam."
+    ],
+    [
+      "Overheard",
+      "“How many sleeps is a week if I skip my nap?”",
+      "— Henry, during calendar negotiations"
+    ]
+  ],
+  "features": [
+    [
+      "Field notes • Lucy",
+      "Look for a black cap",
+      "In the picture on page four, find the bird with a black cap and a black bib. Cover its white cheek with your thumb. How much harder is it to spot the outline of its head?",
+      "Try Lucy’s game outside. Pick one bird. Draw just its light and dark patches before it flies away. Swap sketches and see if someone else can find your bird."
+    ],
+    [
+      "You asked • Theodore",
+      "Why take off the perch?",
+      "“Where will they stand to get in?” Birds that use nest boxes can grip the edge of the opening. A peg gives a hungry visitor a place to stand, too.",
+      "On our model, trace a raindrop down the sloping roof. If rain blows inside, holes in the floor let it drain. Small openings near the roof let air move through."
+    ],
+    [
+      "Night desk • Arthur",
+      "A skyline full of stars",
+      "Draw the shape of your rooftop before sunset. After dark, go outside with a grown-up and put a dot above the roof for each bright point you see. Try again an hour later from the same spot. What moved?"
+    ]
+  ],
+  "serial": [
+    "The envelope was addressed to the smallest house in Maplewood. It had no stamp, just a speck of mud pressed flat with a tiny footprint.",
+    "Pip tried the dollhouse. Too big. He tried the mailbox. Too full. Then he saw a square of yellow light under a mushroom.",
+    "“Post!” he called. A voice from inside said, “Slide it under the door. Quickly, before it hatches.”",
+    "Pip held the envelope to his ear. Something tapped twice. He tapped twice back. From every mushroom in the yard came the sound of bolts sliding open."
+  ],
+  "grid": [
+    "NESTQW",
+    "AOLBEE",
+    "WINGXR",
+    "LKFTOP",
+    "MAPHEN",
+    "SUNZKD"
+  ],
+  "words": [
+    "NEST",
+    "BEE",
+    "WING",
+    "HEN",
+    "SUN"
+  ]
+}
+
