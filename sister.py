@@ -14,5 +14,4 @@ def outside(record):
     <div style="text-align:center;font:13px/1.45 Arial,sans-serif">
       Build your own family newspaper at
       <a style="color:inherit" href="https://github.com/Candlemere/family-press">github.com/Candlemere/family-press</a>
-      (access by invitation)
     </div>""")

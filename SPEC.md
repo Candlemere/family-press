@@ -6,7 +6,7 @@ One configurable press, independent newspaper identities. Print and archive a we
 
 ## Milestones and acceptance
 
-1. Foundation. Maintain the independent private repository, house guides, structured inputs, common layout functions and print tests.
+1. Foundation. Maintain the public engine repository with fictional examples only, house guides, structured inputs, common layout functions and print tests.
 2. Fictional demonstration. Show a complete ordinary spring week in Maplewood, four pages, print proof, chair's agenda, refrigerator page, offline mobile edition, plus a separate Christmas insert and website letter. The sample exercises a motion and a petition. Confirm that proposed changes agree with the final diary, the reader order crosses Sunday, and the external package contains only reviewed material.
 3. Family pilot. Configure name, staff, personal symbols, abilities, locality and editorial preferences privately. Hold a founding election for the town, then choose a seal, flag, motto, landmarks and original mascot. Test a few issues with the family. Gather what people actually used, read aloud or kept.
 4. Household services. Add durable rotations, trade ledger, commitments, interests, growth records, history and archives.

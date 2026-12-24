@@ -2,6 +2,16 @@
 
 A newspaper for a family that runs its kitchen like a restaurant and its backyard like a town. The Bennett Bulletin is a fictional demonstration. No account or service is needed to read the finished files.
 
+## Make your own family newspaper
+
+Start with [the printable example](demo/Bennett-Bulletin.pdf). Pick a lead story together, put the week?s plans on page two, and let each child contribute a question or drawing. You can do this on paper without installing anything.
+
+Anyone is welcome to use and adapt the publishing engine and templates for their own family newspaper. The bundled fonts retain their own licenses.
+
+For a digital edition, choose **Code ? Download ZIP** and extract it into a private local folder. Run the sample below first. Edit issue.json for the headlines, dates, reading order and puzzle, then bulletin.py for the remaining Bennett stories and captions. Replace the example art in assets. For an outside letter, edit sister.json and the family-specific headings and sign-off in sister.py. Review the rendered files before sharing.
+
+This repository is public. Keep real names, schedules, photos and generated family editions out of public forks, commits and issues.
+
 ## Try a meeting
 
 1. Open [the one-page agenda](demo/Agenda.pdf) beside [the council proof](demo/Council-Proof.pdf). Ask whether to set aside the sunny fence for wildlife and whether to serve pancakes on Friday.
